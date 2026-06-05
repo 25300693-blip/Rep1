@@ -118,7 +118,7 @@ ORDER BY i.fecha_registro DESC;
 
 - **Angel de Jesus Mondragon Ceron**
 25300693@uttt.edu.mx
-- [Tu Enlace a LinkedIn o Email]
+
 
 ---
 
